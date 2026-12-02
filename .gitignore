@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.local
+*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv
+# (uv.lock IS committed)
+
+# Data cache (idempotent raw API/CSV snapshots). data/static/ IS committed.
+data/cache/
+
+# Agent worktrees + overnight loop logs (the dated ENTRY snapshots under docs/runs/ ARE committed)
+.claude/worktrees/
+docs/runs/loop/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Run grids are derived from a paid odds API — never publish
+docs/runs/*/grids.json
+
+# Third-party (Understat) derived; rebuild with scripts/fetch_setpiece_metrics.py
+data/static/player_setpiece_metrics.csv
+
+# Generated from local Understat-derived metrics; rebuild with the scripts that write them
+docs/runs/setpiece_threats_review.md
+docs/runs/national_takers_review.md
+
+# Backups written by scripts/regen_national_takers.py
+data/static/*.bak*

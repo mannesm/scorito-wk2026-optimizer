@@ -1,0 +1,127 @@
+{
+ "groups": {
+  "situation": {
+   "2024": {
+    "OpenPlay": {
+     "situation": "OpenPlay",
+     "season": "2024",
+     "goals": "14",
+     "shots": "88",
+     "xG": "15.42",
+     "assists": "4",
+     "key_passes": "19",
+     "xA": "3.11",
+     "npg": "14",
+     "npxG": "15.42",
+     "time": 2410
+    },
+    "FromCorner": {
+     "situation": "FromCorner",
+     "season": "2024",
+     "goals": "1",
+     "shots": "9",
+     "xG": "0.95",
+     "assists": "0",
+     "key_passes": "1",
+     "xA": "0.2",
+     "npg": "1",
+     "npxG": "0.95",
+     "time": 2410
+    },
+    "Penalty": {
+     "situation": "Penalty",
+     "season": "2024",
+     "goals": "5",
+     "shots": "6",
+     "xG": "4.57",
+     "assists": "0",
+     "key_passes": "0",
+     "xA": "0",
+     "npg": "0",
+     "npxG": "0",
+     "time": 2410
+    },
+    "SetPiece": {
+     "situation": "SetPiece",
+     "season": "2024",
+     "goals": "1",
+     "shots": "4",
+     "xG": "0.61",
+     "assists": "0",
+     "key_passes": "0",
+     "xA": "0",
+     "npg": "1",
+     "npxG": "0.61",
+     "time": 2410
+    },
+    "DirectFreekick": {
+     "situation": "DirectFreekick",
+     "season": "2024",
+     "goals": "1",
+     "shots": "5",
+     "xG": "0.42",
+     "assists": "0",
+     "key_passes": "0",
+     "xA": "0",
+     "npg": "1",
+     "npxG": "0.42",
+     "time": 2410
+    }
+   },
+   "2025": {
+    "OpenPlay": {
+     "situation": "OpenPlay",
+     "season": "2025",
+     "goals": "16",
+     "shots": "92",
+     "xG": "16.88",
+     "assists": "5",
+     "key_passes": "21",
+     "xA": "3.74",
+     "npg": "16",
+     "npxG": "16.88",
+     "time": 2650
+    },
+    "FromCorner": {
+     "situation": "FromCorner",
+     "season": "2025",
+     "goals": "0",
+     "shots": "10",
+     "xG": "1.34",
+     "assists": "0",
+     "key_passes": "1",
+     "xA": "0.12",
+     "npg": "0",
+     "npxG": "1.34",
+     "time": 2650
+    },
+    "Penalty": {
+     "situation": "Penalty",
+     "season": "2025",
+     "goals": "3",
+     "shots": "4",
+     "xG": "3.04",
+     "assists": "0",
+     "key_passes": "0",
+     "xA": "0",
+     "npg": "0",
+     "npxG": "0",
+     "time": 2650
+    },
+    "SetPiece": {
+     "situation": "SetPiece",
+     "season": "2025",
+     "goals": "0",
+     "shots": "3",
+     "xG": "0.4",
+     "assists": "0",
+     "key_passes": "1",
+     "xA": "0.07",
+     "npg": "0",
+     "npxG": "0.4",
+     "time": 2650
+    }
+   }
+  }
+ }
+}

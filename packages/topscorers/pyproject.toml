@@ -1,0 +1,20 @@
+[project]
+name = "scorito-topscorers"
+version = "0.1.0"
+description = "WP4 — market-primary expected-goals topscorer EV selection (the 4:2:1 position edge) for wc-scorito-ai"
+requires-python = ">=3.13"
+dependencies = [
+    "scorito-contracts",
+    "numpy>=1.26",
+    "structlog>=24.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scorito_topscorers"]
+
+[tool.uv.sources]
+scorito-contracts = { workspace = true }

@@ -1,0 +1,39 @@
+{
+  "note": "Entirely synthetic: fictional teams and players, invented decimal odds. Not real market data.",
+  "group": "A",
+  "teams": [
+    {"iso3": "TMA", "name": "Team A"},
+    {"iso3": "TMB", "name": "Team B"},
+    {"iso3": "TMC", "name": "Team C"},
+    {"iso3": "TMD", "name": "Team D"}
+  ],
+  "matches": [
+    {"id": "DEMO_01", "kickoff": "2026-06-12T18:00:00Z", "home": "TMA", "away": "TMB",
+     "h2h": [1.80, 3.60, 4.50], "over_under_2_5": [1.90, 1.95]},
+    {"id": "DEMO_02", "kickoff": "2026-06-12T21:00:00Z", "home": "TMC", "away": "TMD",
+     "h2h": [2.60, 3.10, 2.80], "over_under_2_5": [2.05, 1.80]},
+    {"id": "DEMO_03", "kickoff": "2026-06-17T18:00:00Z", "home": "TMA", "away": "TMC",
+     "h2h": [2.10, 3.30, 3.60], "over_under_2_5": [1.95, 1.90]},
+    {"id": "DEMO_04", "kickoff": "2026-06-17T21:00:00Z", "home": "TMB", "away": "TMD",
+     "h2h": [2.40, 3.20, 3.00], "over_under_2_5": [2.10, 1.75]},
+    {"id": "DEMO_05", "kickoff": "2026-06-22T20:00:00Z", "home": "TMA", "away": "TMD",
+     "h2h": [1.55, 4.00, 6.00], "over_under_2_5": [1.85, 2.00]},
+    {"id": "DEMO_06", "kickoff": "2026-06-22T20:00:00Z", "home": "TMB", "away": "TMC",
+     "h2h": [2.90, 3.10, 2.45], "over_under_2_5": [2.15, 1.72]}
+  ],
+  "scorer_odds_matches": ["DEMO_01", "DEMO_02"],
+  "players": [
+    {"id": "TMA_fwd", "name": "Alpha Forward", "team": "TMA", "position": "ATT", "anytime": 2.40},
+    {"id": "TMA_mid", "name": "Alpha Midfielder", "team": "TMA", "position": "MID", "anytime": 4.00},
+    {"id": "TMA_def", "name": "Alpha Defender", "team": "TMA", "position": "DEF", "anytime": 5.50},
+    {"id": "TMA_gk", "name": "Alpha Keeper", "team": "TMA", "position": "GK", "anytime": null},
+    {"id": "TMB_fwd", "name": "Bravo Forward", "team": "TMB", "position": "ATT", "anytime": 3.20},
+    {"id": "TMB_mid", "name": "Bravo Midfielder", "team": "TMB", "position": "MID", "anytime": 5.00},
+    {"id": "TMB_def", "name": "Bravo Defender", "team": "TMB", "position": "DEF", "anytime": 9.00},
+    {"id": "TMC_fwd", "name": "Charlie Forward", "team": "TMC", "position": "ATT", "anytime": 2.90},
+    {"id": "TMC_mid", "name": "Charlie Midfielder", "team": "TMC", "position": "MID", "anytime": 4.50},
+    {"id": "TMC_def", "name": "Charlie Defender", "team": "TMC", "position": "DEF", "anytime": 6.50},
+    {"id": "TMD_fwd", "name": "Delta Forward", "team": "TMD", "position": "ATT", "anytime": 3.40},
+    {"id": "TMD_mid", "name": "Delta Midfielder", "team": "TMD", "position": "MID", "anytime": 5.50}
+  ]
+}

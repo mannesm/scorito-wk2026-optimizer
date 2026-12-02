@@ -1,0 +1,357 @@
+[
+ {
+  "id": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+  "sport_key": "soccer_fifa_world_cup",
+  "sport_title": "FIFA World Cup",
+  "commence_time": "2026-06-11T19:00:00Z",
+  "home_team": "Mexico",
+  "away_team": "South Africa",
+  "bookmakers": [
+   {
+    "key": "northbet",
+    "title": "NorthBet",
+    "last_update": "2026-06-09T00:42:10Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:42:10Z",
+      "outcomes": [
+       {
+        "name": "Mexico",
+        "price": 1.44
+       },
+       {
+        "name": "South Africa",
+        "price": 7.73
+       },
+       {
+        "name": "Draw",
+        "price": 4.42
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "harborwager",
+    "title": "Harbor Wager",
+    "last_update": "2026-06-09T00:43:11Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "Mexico",
+        "price": 1.47
+       },
+       {
+        "name": "South Africa",
+        "price": 8.17
+       },
+       {
+        "name": "Draw",
+        "price": 4.36
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.9,
+        "point": 2.25
+       },
+       {
+        "name": "Under",
+        "price": 1.98,
+        "point": 2.25
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lakeside_ex_eu",
+    "title": "Lakeside Exchange",
+    "last_update": "2026-06-09T00:44:12Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:44:12Z",
+      "outcomes": [
+       {
+        "name": "Mexico",
+        "price": 1.49
+       },
+       {
+        "name": "South Africa",
+        "price": 8.67
+       },
+       {
+        "name": "Draw",
+        "price": 4.43
+       }
+      ]
+     },
+     {
+      "key": "h2h_lay",
+      "last_update": "2026-06-09T00:44:12Z",
+      "outcomes": [
+       {
+        "name": "Mexico",
+        "price": 1.53
+       },
+       {
+        "name": "South Africa",
+        "price": 8.93
+       },
+       {
+        "name": "Draw",
+        "price": 4.56
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+  "sport_key": "soccer_fifa_world_cup",
+  "sport_title": "FIFA World Cup",
+  "commence_time": "2026-06-12T02:00:00Z",
+  "home_team": "South Korea",
+  "away_team": "Czech Republic",
+  "bookmakers": [
+   {
+    "key": "northbet",
+    "title": "NorthBet",
+    "last_update": "2026-06-09T00:42:10Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:42:10Z",
+      "outcomes": [
+       {
+        "name": "South Korea",
+        "price": 2.54
+       },
+       {
+        "name": "Czech Republic",
+        "price": 2.73
+       },
+       {
+        "name": "Draw",
+        "price": 3.44
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fjordplay",
+    "title": "Fjord Play",
+    "last_update": "2026-06-09T00:43:11Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "South Korea",
+        "price": 2.6
+       },
+       {
+        "name": "Czech Republic",
+        "price": 2.79
+       },
+       {
+        "name": "Draw",
+        "price": 3.36
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.05,
+        "point": 2.5
+       },
+       {
+        "name": "Under",
+        "price": 1.81,
+        "point": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lakeside_ex_eu",
+    "title": "Lakeside Exchange",
+    "last_update": "2026-06-09T00:44:12Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:44:12Z",
+      "outcomes": [
+       {
+        "name": "South Korea",
+        "price": 2.72
+       },
+       {
+        "name": "Czech Republic",
+        "price": 2.79
+       },
+       {
+        "name": "Draw",
+        "price": 3.53
+       }
+      ]
+     },
+     {
+      "key": "h2h_lay",
+      "last_update": "2026-06-09T00:44:12Z",
+      "outcomes": [
+       {
+        "name": "South Korea",
+        "price": 2.8
+       },
+       {
+        "name": "Czech Republic",
+        "price": 2.87
+       },
+       {
+        "name": "Draw",
+        "price": 3.64
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1122334455667788990011aabbccddee",
+  "sport_key": "soccer_fifa_world_cup",
+  "sport_title": "FIFA World Cup",
+  "commence_time": "2026-06-12T19:00:00Z",
+  "home_team": "Canada",
+  "away_team": "Bosnia & Herzegovina",
+  "bookmakers": [
+   {
+    "key": "alpinebet_nl",
+    "title": "AlpineBet (NL)",
+    "last_update": "2026-06-09T00:42:10Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:42:10Z",
+      "outcomes": [
+       {
+        "name": "Canada",
+        "price": 1.82
+       },
+       {
+        "name": "Bosnia & Herzegovina",
+        "price": 4.37
+       },
+       {
+        "name": "Draw",
+        "price": 3.54
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-06-09T00:42:10Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.93,
+        "point": 2.5
+       },
+       {
+        "name": "Under",
+        "price": 1.85,
+        "point": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "alpinebet_se",
+    "title": "AlpineBet (SE)",
+    "last_update": "2026-06-09T00:43:11Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "Canada",
+        "price": 1.83
+       },
+       {
+        "name": "Bosnia & Herzegovina",
+        "price": 4.54
+       },
+       {
+        "name": "Draw",
+        "price": 3.4
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-06-09T00:43:11Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.93,
+        "point": 2.5
+       },
+       {
+        "name": "Under",
+        "price": 1.85,
+        "point": 2.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "summitplay_se",
+    "title": "SummitPlay (SE)",
+    "last_update": "2026-06-09T00:44:12Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-06-09T00:44:12Z",
+      "outcomes": [
+       {
+        "name": "Canada",
+        "price": 1.79
+       },
+       {
+        "name": "Bosnia & Herzegovina",
+        "price": 4.45
+       },
+       {
+        "name": "Draw",
+        "price": 3.49
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

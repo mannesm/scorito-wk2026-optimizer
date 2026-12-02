@@ -1,0 +1,14 @@
+{
+  "entry_hash": "sha256:80ec9ed8de6d2aa03b7312898ccf3daff42f94282f8336d204fc0f3ebca7dd80",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "objective": "ev_points",
+  "expected_total_points": 573.3200103066138,
+  "p_win_estimate": null,
+  "odds_coverage_market_grids": 8,
+  "champion": null,
+  "notes": [
+    "knockout R16: 8 matches, after-extra-time grids, champion locked (carried as None)",
+    "odds pooled over regions ['eu', 'uk', 'us', 'au']; market grids 8/8"
+  ],
+  "created_utc": "2026-07-04T09:28:21.534804+00:00"
+}

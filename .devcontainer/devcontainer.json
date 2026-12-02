@@ -1,0 +1,38 @@
+{
+  "name": "wc-scorito-ai",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "TZ": "Europe/Amsterdam"
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ]
+    }
+  },
+  "remoteUser": "vscode",
+  "containerEnv": {
+    "NODE_OPTIONS": "--max-old-space-size=4096",
+    "CLAUDE_CONFIG_DIR": "/home/vscode/.claude",
+    "MAX_THINKING_TOKENS": "8000",
+    "POWERLEVEL9K_DISABLE_GITSTATUS": "true"
+  },
+  "mounts": [
+    "source=scorito-claude-config,target=/home/vscode/.claude,type=volume",
+    "source=scorito-bashhistory,target=/commandhistory,type=volume"
+  ],
+  "postCreateCommand": "uv sync || true"
+  // Egress firewall is OPTIONAL hardening, OFF by default (container isolation is the real boundary).
+  // To enable it, re-add these keys (and keep init-firewall.sh):
+  //   "runArgs": ["--cap-add=NET_ADMIN", "--cap-add=NET_RAW"],
+  //   "postStartCommand": "sudo /usr/local/bin/init-firewall.sh",
+  //   "waitFor": "postStartCommand"
+}

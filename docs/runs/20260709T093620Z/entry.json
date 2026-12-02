@@ -1,0 +1,187 @@
+{
+  "created_utc": "2026-07-09T09:36:20.740228Z",
+  "phase": "QF",
+  "scorelines": [
+    {
+      "match_id": "b6e926d7f026782b9cab2fa02b823d92",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 92.81622590893275,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          91.9630249347673
+        ],
+        [
+          2,
+          1,
+          91.85770849191728
+        ],
+        [
+          3,
+          0,
+          88.72945684603393
+        ]
+      ]
+    },
+    {
+      "match_id": "fca257de4583bd4bc592e8b2a8f24ad7",
+      "home_goals": 2,
+      "away_goals": 1,
+      "expected_points": 88.81780254842832,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          88.00827455362122
+        ],
+        [
+          2,
+          0,
+          87.70574411513768
+        ],
+        [
+          3,
+          1,
+          85.32948395665414
+        ]
+      ]
+    },
+    {
+      "match_id": "e66e4478b739fa0657a7a11235e1fcee",
+      "home_goals": 1,
+      "away_goals": 2,
+      "expected_points": 79.73641594548464,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          78.17554396386615
+        ],
+        [
+          0,
+          2,
+          77.64317775937653
+        ],
+        [
+          1,
+          3,
+          76.03960382367988
+        ]
+      ]
+    },
+    {
+      "match_id": "200d9cd5eda092c7eb778cc104cd2fd2",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 87.6405495844322,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          85.78656250921966
+        ],
+        [
+          2,
+          0,
+          85.73503064712366
+        ],
+        [
+          3,
+          0,
+          82.12122450753745
+        ]
+      ]
+    }
+  ],
+  "topscorers": [
+    {
+      "phase": "QF",
+      "player": {
+        "player_id": "FRA_kylian_mbappe",
+        "display": "Kylian Mbappé",
+        "team": {
+          "iso3": "FRA",
+          "display": "France",
+          "martj42_name": "France",
+          "elo_name": "France"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 0.7246730672907268,
+      "expected_points": 23.189538153303257
+    },
+    {
+      "phase": "QF",
+      "player": {
+        "player_id": "ENG_harry_kane",
+        "display": "Harry Kane",
+        "team": {
+          "iso3": "ENG",
+          "display": "England",
+          "martj42_name": "England",
+          "elo_name": "England"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.675999449399167,
+      "expected_points": 21.631982380773344
+    },
+    {
+      "phase": "QF",
+      "player": {
+        "player_id": "ARG_lionel_messi",
+        "display": "Lionel Messi",
+        "team": {
+          "iso3": "ARG",
+          "display": "Argentina",
+          "martj42_name": "Argentina",
+          "elo_name": "Argentina"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.668538999758549,
+      "expected_points": 21.39324799227357
+    },
+    {
+      "phase": "QF",
+      "player": {
+        "player_id": "ENG_jude_bellingham",
+        "display": "Jude Bellingham",
+        "team": {
+          "iso3": "ENG",
+          "display": "England",
+          "martj42_name": "England",
+          "elo_name": "England"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.3249956153997686,
+      "expected_points": 20.799719385585192
+    }
+  ],
+  "champion": null,
+  "objective": "ev_points",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "expected_total_points": 436.0254818992133,
+  "p_win_estimate": null,
+  "entry_hash": "sha256:d70355c16d66f859da44dd773ae913df6a3641e16a606120ba6b8ad03d55228d",
+  "model_snapshot_ref": ""
+}

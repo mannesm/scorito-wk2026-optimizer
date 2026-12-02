@@ -1,0 +1,25 @@
+[project]
+name = "scorito-backtest"
+version = "0.1.0"
+description = "WP7 — point-in-time walk-forward backtest, RPS/Brier/reliability metrics, rule-scoring + the deterministic overnight gate for wc-scorito-ai"
+requires-python = ">=3.13"
+dependencies = [
+    "scorito-contracts",
+    "numpy>=1.26",
+    "structlog>=24.1",
+]
+
+[project.optional-dependencies]
+# penaltyblog is only needed for the SLOW real-martj42 walk-forward (the WP2 history model)
+# and for cross-checking RPS against pb.metrics. The fast offline gate + unit suite do NOT need it.
+penaltyblog = ["penaltyblog==1.11.0", "pandas>=2.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scorito_backtest"]
+
+[tool.uv.sources]
+scorito-contracts = { workspace = true }

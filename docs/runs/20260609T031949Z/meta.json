@@ -1,0 +1,13 @@
+{
+  "entry_hash": "sha256:11d1c432ae6fe8543ade836489ada69a512f69b9ac5464e96afa599c7819a0fa",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "objective": "expected_rank",
+  "expected_total_points": 1662.2330620392424,
+  "p_win_estimate": null,
+  "odds_coverage_market_grids": 72,
+  "champion": "BRA",
+  "notes": [
+    "topscorers: scorer odds for 48 teams from 72 events (48 books)"
+  ],
+  "created_utc": "2026-06-09T03:19:49.585207+00:00"
+}

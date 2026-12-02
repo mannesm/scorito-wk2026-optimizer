@@ -1,0 +1,25 @@
+[project]
+name = "scorito-data"
+version = "0.1.0"
+description = "Idempotent, cached data ingest (martj42 fixtures/history, The Odds API, Wikipedia squads) for wc-scorito-ai"
+requires-python = ">=3.13"
+dependencies = [
+    "scorito-contracts",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "pyyaml>=6.0",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "httpx>=0.27",
+    "structlog>=24.1",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.2",
+    "unidecode>=1.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scorito_data"]

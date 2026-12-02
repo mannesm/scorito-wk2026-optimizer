@@ -1,0 +1,139 @@
+{
+  "created_utc": "2026-07-14T15:03:39.219755Z",
+  "phase": "SF",
+  "scorelines": [
+    {
+      "match_id": "f9aa13a662d1658e5a02cfc06d6a2d73",
+      "home_goals": 2,
+      "away_goals": 1,
+      "expected_points": 81.7153593203197,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          80.64795139124152
+        ],
+        [
+          2,
+          0,
+          78.6827088279054
+        ],
+        [
+          3,
+          1,
+          76.56874327580327
+        ]
+      ]
+    },
+    {
+      "match_id": "ced22494ae0bbb8cc4f7108bf6f493df",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 75.1587435056242,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          74.01509177257492
+        ],
+        [
+          2,
+          0,
+          71.55629967910944
+        ],
+        [
+          3,
+          1,
+          68.6849208088607
+        ]
+      ]
+    }
+  ],
+  "topscorers": [
+    {
+      "phase": "SF",
+      "player": {
+        "player_id": "FRA_kylian_mbappe",
+        "display": "Kylian Mbappé",
+        "team": {
+          "iso3": "FRA",
+          "display": "France",
+          "martj42_name": "France",
+          "elo_name": "France"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 0.6165441316029543,
+      "expected_points": 24.661765264118173
+    },
+    {
+      "phase": "SF",
+      "player": {
+        "player_id": "ENG_jude_bellingham",
+        "display": "Jude Bellingham",
+        "team": {
+          "iso3": "ENG",
+          "display": "England",
+          "martj42_name": "England",
+          "elo_name": "England"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.279828979005844,
+      "expected_points": 22.386318320467524
+    },
+    {
+      "phase": "SF",
+      "player": {
+        "player_id": "ARG_lionel_messi",
+        "display": "Lionel Messi",
+        "team": {
+          "iso3": "ARG",
+          "display": "Argentina",
+          "martj42_name": "Argentina",
+          "elo_name": "Argentina"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.4953464785858257,
+      "expected_points": 19.813859143433028
+    },
+    {
+      "phase": "SF",
+      "player": {
+        "player_id": "ENG_harry_kane",
+        "display": "Harry Kane",
+        "team": {
+          "iso3": "ENG",
+          "display": "England",
+          "martj42_name": "England",
+          "elo_name": "England"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": true,
+        "is_set_piece_taker": true
+      },
+      "expected_goals": 0.4927063925168581,
+      "expected_points": 19.708255700674325
+    }
+  ],
+  "champion": null,
+  "objective": "ev_points",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "expected_total_points": 243.44430125463697,
+  "p_win_estimate": null,
+  "entry_hash": "sha256:12f8a5360852606bf0d714b39db6b380f25d3373d1bf1b90ed862d81e7f8b310",
+  "model_snapshot_ref": ""
+}

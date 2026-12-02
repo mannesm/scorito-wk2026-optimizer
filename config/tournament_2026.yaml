@@ -1,0 +1,47 @@
+# tournament_2026.yaml — WC2026 group draw (official, drawn 2025-12-05, Washington D.C.)
+#
+# Source of truth for GROUP letters + host non-neutral flags (WP1 OPEN-3 default).
+# Team matchups + dates come from martj42 results.csv (the 72 NA-scored FIFA World Cup rows).
+# martj42 does NOT label groups A-L, so martj42.py assigns Match.group from this file by
+# matching the unordered team pair against the group memberships below.
+#
+# Host nations are pre-allocated and play their home group games NON-neutral:
+#   Mexico -> Group A, Canada -> Group B, United States -> Group D.
+# martj42's `neutral` column already encodes this; martj42.py cross-checks against `hosts`
+# below and RAISES (no silent fix) if a host home game is flagged neutral, or a non-host
+# group game is flagged non-neutral.
+#
+# Team keys are martj42_name strings (the join key in results.csv); the crosswalk
+# (data/static/team_crosswalk.csv) maps them to ISO-3 TeamRef.
+
+format:
+  teams: 48
+  groups: 12
+  group_matches: 72
+  total_matches: 104
+  start_date: "2026-06-11"
+  end_date: "2026-07-19"
+
+# Group-stage deadline (Scorito): Thu 11 June 2026, 21:00 CEST (== 19:00 UTC).
+deadline:
+  group_phase_local: "2026-06-11T21:00:00+02:00"
+  group_phase_utc: "2026-06-11T19:00:00+00:00"
+
+hosts:
+  Mexico: A
+  Canada: B
+  United States: D
+
+groups:
+  A: [Mexico, South Africa, South Korea, Czech Republic]
+  B: [Canada, Bosnia and Herzegovina, Qatar, Switzerland]
+  C: [Brazil, Morocco, Haiti, Scotland]
+  D: [United States, Paraguay, Australia, Turkey]
+  E: [Germany, Curaçao, Ivory Coast, Ecuador]
+  F: [Netherlands, Japan, Sweden, Tunisia]
+  G: [Belgium, Egypt, Iran, New Zealand]
+  H: [Spain, Cape Verde, Saudi Arabia, Uruguay]
+  I: [France, Senegal, Iraq, Norway]
+  J: [Argentina, Algeria, Austria, Jordan]
+  K: [Portugal, DR Congo, Uzbekistan, Colombia]
+  L: [England, Croatia, Ghana, Panama]

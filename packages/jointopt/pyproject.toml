@@ -1,0 +1,25 @@
+[project]
+name = "scorito-jointopt"
+version = "0.1.0"
+description = "WP9 — global joint simulation optimizer (the contrarian engine): a swappable objective J(entry) over a Common-Random-Numbers tournament sample for wc-scorito-ai"
+requires-python = ">=3.13"
+dependencies = [
+    "scorito-contracts",
+    "scorito-tournament",
+    "scorito-scorelines",
+    "numpy>=1.26",
+    "pydantic>=2.7",
+    "structlog>=24.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scorito_jointopt"]
+
+[tool.uv.sources]
+scorito-contracts = { workspace = true }
+scorito-tournament = { workspace = true }
+scorito-scorelines = { workspace = true }

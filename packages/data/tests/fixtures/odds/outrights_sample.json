@@ -1,0 +1,116 @@
+[
+ {
+  "id": "outright_event_fifa_2026_winner",
+  "sport_key": "soccer_fifa_world_cup",
+  "sport_title": "FIFA World Cup",
+  "commence_time": "2026-06-11T19:00:00Z",
+  "bookmakers": [
+   {
+    "key": "northbet",
+    "title": "NorthBet",
+    "last_update": "2026-06-09T00:42:23Z",
+    "markets": [
+     {
+      "key": "outrights",
+      "last_update": "2026-06-09T00:42:23Z",
+      "outcomes": [
+       {
+        "name": "Spain",
+        "price": 6.0
+       },
+       {
+        "name": "France",
+        "price": 6.5
+       },
+       {
+        "name": "England",
+        "price": 7.5
+       },
+       {
+        "name": "Brazil",
+        "price": 8.5
+       },
+       {
+        "name": "Argentina",
+        "price": 9.5
+       },
+       {
+        "name": "Germany",
+        "price": 12.0
+       },
+       {
+        "name": "Portugal",
+        "price": 14.0
+       },
+       {
+        "name": "Netherlands",
+        "price": 16.0
+       },
+       {
+        "name": "USA",
+        "price": 40.0
+       },
+       {
+        "name": "South Korea",
+        "price": 240.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lakeside_ex",
+    "title": "Lakeside Exchange",
+    "last_update": "2026-06-09T00:41:00Z",
+    "markets": [
+     {
+      "key": "outrights",
+      "last_update": "2026-06-09T00:41:00Z",
+      "outcomes": [
+       {
+        "name": "Spain",
+        "price": 6.2
+       },
+       {
+        "name": "France",
+        "price": 6.4
+       },
+       {
+        "name": "England",
+        "price": 7.7
+       },
+       {
+        "name": "Brazil",
+        "price": 8.3
+       },
+       {
+        "name": "Argentina",
+        "price": 9.8
+       },
+       {
+        "name": "Germany",
+        "price": 11.6
+       },
+       {
+        "name": "Portugal",
+        "price": 14.5
+       },
+       {
+        "name": "Netherlands",
+        "price": 15.5
+       },
+       {
+        "name": "USA",
+        "price": 38.0
+       },
+       {
+        "name": "South Korea",
+        "price": 250.0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

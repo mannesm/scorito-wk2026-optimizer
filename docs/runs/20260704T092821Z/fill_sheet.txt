@@ -1,0 +1,26 @@
+SCORITO WK 2026 — FILL SHEET (manual entry)
+===========================================
+
+R16 SCORELINES (8)
+------------------
+                  Canada (CAN)  0 - 1  Morocco (MAR)                 [#9c7073ae2c29ee4881bb695f92168c68]
+                Paraguay (PRY)  0 - 2  France (FRA)                  [#c798a1ffdeda28e82d930e7145a8ff10]
+                  Brazil (BRA)  2 - 1  Norway (NOR)                  [#a4634eae056c18d705e3feffb347163f]
+                  Mexico (MEX)  0 - 1  England (ENG)                 [#e61a7b471cadc8e3849158ed59d49cab]
+                Portugal (PRT)  1 - 2  Spain (ESP)                   [#16ed3adcf661b3a9bea39871a2d204df]
+                     USA (USA)  1 - 2  Belgium (BEL)                 [#810f80b3ae79f5e86b3747ca15718ed8]
+               Argentina (ARG)  1 - 0  Egypt (EGY)                   [#190922affd0be754bfefd71548dbf90d]
+             Switzerland (CHE)  0 - 1  Colombia (COL)                [#a6da973c5749ce60adab77d64b3664f4]
+
+TOPSCORERS (4)
+--------------
+   1. Kylian Mbappé (FRA, ATT)  [#FRA_kylian_mbappe]
+   2. Ismael Saibari (MAR, MID)  [#MAR_ismael_saibari]
+   3. Rayan Cherki (FRA, MID)  [#FRA_rayan_cherki]
+   4. Lionel Messi (ARG, ATT)  [#ARG_lionel_messi]
+
+CHAMPION (locked at the group deadline)
+---------------------------------------
+  (no champion)
+
+READBACK CHECKSUM: 8 scorelines, 15 total goals

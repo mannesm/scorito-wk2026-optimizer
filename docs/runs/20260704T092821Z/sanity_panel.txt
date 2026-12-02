@@ -1,0 +1,23 @@
+COMPONENT POINT BUDGET
+----------------------
+  match              492.09
+  standings            0.00
+  topscorer           81.23
+  champion             0.00
+  TOTAL              573.32
+  (entry.expected_total_points = 573.32)
+
+TOP ALTERNATIVES PER MATCH
+--------------------------
+  9c7073ae2c29ee4881bb695f92168c68 pick 0-1 (EV 63.1)  alts: 1-2 (EV 62.1), 0-2 (EV 61.7), 0-3 (EV 59.1)
+  c798a1ffdeda28e82d930e7145a8ff10 pick 0-2 (EV 86.9)  alts: 0-3 (EV 85.6), 0-1 (EV 85.5), 1-2 (EV 84.0)
+  a4634eae056c18d705e3feffb347163f pick 2-1 (EV 60.7)  alts: 1-0 (EV 59.5), 2-0 (EV 59.2), 3-1 (EV 58.0)
+  e61a7b471cadc8e3849158ed59d49cab pick 0-1 (EV 48.0)  alts: 1-2 (EV 47.2), 0-2 (EV 45.8), 1-3 (EV 44.0)
+  16ed3adcf661b3a9bea39871a2d204df pick 1-2 (EV 58.2)  alts: 0-1 (EV 57.5), 0-2 (EV 56.8), 1-3 (EV 55.2)
+  810f80b3ae79f5e86b3747ca15718ed8 pick 1-2 (EV 44.9)  alts: 0-1 (EV 43.7), 0-2 (EV 42.8), 2-1 (EV 42.7)
+  190922affd0be754bfefd71548dbf90d pick 1-0 (EV 78.8)  alts: 2-0 (EV 78.6), 2-1 (EV 76.6), 3-0 (EV 76.0)
+  a6da973c5749ce60adab77d64b3664f4 pick 0-1 (EV 51.4)  alts: 1-2 (EV 50.7), 0-2 (EV 49.5), 1-3 (EV 47.5)
+
+WHERE WE DIFFER FROM CHALK
+--------------------------
+  (every pick equals the modal/chalk scoreline)

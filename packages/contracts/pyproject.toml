@@ -1,0 +1,17 @@
+[project]
+name = "scorito-contracts"
+version = "0.1.0"
+description = "Shared typed contracts + the rule-agnostic scoring objective for wc-scorito-ai"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scorito_contracts"]

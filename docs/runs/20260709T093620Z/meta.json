@@ -1,0 +1,14 @@
+{
+  "entry_hash": "sha256:d70355c16d66f859da44dd773ae913df6a3641e16a606120ba6b8ad03d55228d",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "objective": "ev_points",
+  "expected_total_points": 436.0254818992133,
+  "p_win_estimate": null,
+  "odds_coverage_market_grids": 4,
+  "champion": null,
+  "notes": [
+    "knockout QF: 4 matches, after-extra-time grids, champion locked (carried as None)",
+    "odds pooled over regions ['eu', 'uk', 'us', 'au']; market grids 4/4"
+  ],
+  "created_utc": "2026-07-09T09:36:20.740228+00:00"
+}

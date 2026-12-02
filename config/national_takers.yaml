@@ -1,0 +1,259 @@
+# Curated national-team penalty / set-piece takers — the authoritative "WHO".
+#
+# This file answers WHO takes penalties / free-kicks / corners at the NATIONAL-TEAM level. It is the fix
+# for a STRUCTURAL gap: club metrics (Understat) are Big-5-only, so they are blind to takers who play in
+# MLS / Eredivisie / Saudi / Portugal / etc. (Messi, Depay, ...) and would mis-flag a Big-5 squad-mate.
+# Club data (local, built by scripts/fetch_setpiece_metrics.py) answers HOW GOOD (conversion / volume); THIS file
+# answers WHO. (ADR-0013 / the topscorer E[goals] penalty fold-in.)
+#
+# Source: rotowire.com — "2026 World Cup Set-Piece Takers: Penalties, Corners & Free Kicks by Team"
+# (fetched 2026-06-09). Cross-checked against user-confirmed corrections (GER Havertz/Kimmich,
+# NLD Depay/Gakpo, ARG Messi/Lautaro — all agree).
+#
+# Two-name penalty boards are real (primary + backup) — encode both; the resolver assigns P(taker)
+# (primary ~0.75 / backup ~0.20). A "?" backup is omitted. These resolve to flag_source
+# "national_curated" (verified-grade) which GATES the E[goals] penalty fold-in in the topscorer model.
+meta:
+  source: rotowire-2026-setpiece-takers
+  fetched_utc: "2026-06-09"
+  default_confidence: 0.85
+  p_taker_primary: 0.75
+  p_taker_backup: 0.20
+teams:
+  - team: Mexico
+    penalty_primary: Raul Jimenez
+    penalty_backup: Orbelin Pineda
+    free_kick: Alexis Vega
+    corner: Brian Gutierrez
+  - team: South Africa
+    penalty_primary: Oswin Appollis
+    penalty_backup: Lyle Foster
+    free_kick: Oswin Appollis
+    corner: Teboho Mokoena
+  - team: South Korea
+    penalty_primary: Son Heung-Min
+    penalty_backup: Hwang Hee-Chan
+    free_kick: Son Heung-Min
+    corner: Lee Kang-In
+  - team: Czechia
+    penalty_primary: Patrik Schick
+    penalty_backup: Tomas Soucek
+    free_kick: Vladimir Coufal
+    corner: David Jurasek
+  - team: Canada
+    penalty_primary: Jonathan David
+    free_kick: Stephen Eustaquio
+    corner: Mathieu Choiniere
+  - team: Qatar
+    penalty_primary: Akram Afif
+    penalty_backup: Almoez Ali
+    free_kick: Akram Afif
+    corner: Edmilson Junior
+  - team: Switzerland
+    penalty_primary: Granit Xhaka
+    penalty_backup: Breel Embolo
+    free_kick: Ruben Vargas
+    corner: Fabian Rieder
+  - team: Bosnia-Herzegovina
+    penalty_primary: Kerim Alajbegovic
+    penalty_backup: Amir Hadziahmetovic
+    free_kick: Kerim Alajbegovic
+    corner: Esmir Bajraktarevic
+  - team: Brazil
+    penalty_primary: Raphinha
+    penalty_backup: Igor Thiago
+    free_kick: Raphinha
+    corner: Bruno Guimaraes
+  - team: Morocco
+    penalty_primary: Brahim Diaz
+    penalty_backup: Achraf Hakimi
+    free_kick: Achraf Hakimi
+    corner: Bilal El Khannouss
+  - team: Haiti
+    penalty_primary: Duckens Nazon
+    penalty_backup: Wilson Isidor
+    free_kick: Jean-Ricner Bellegarde
+    corner: Louicius Deedson
+  - team: Scotland
+    penalty_primary: Scott McTominay
+    penalty_backup: John McGinn
+    free_kick: John McGinn
+    corner: Lewis Ferguson
+  - team: United States
+    penalty_primary: Christian Pulisic
+    penalty_backup: Folarin Balogun
+    free_kick: Christian Pulisic
+    corner: Malik Tillman
+  - team: Paraguay
+    penalty_primary: Julio Enciso
+    penalty_backup: Diego Gomez
+    free_kick: Diego Gomez
+    corner: Julio Enciso
+  - team: Australia
+    penalty_primary: Ajdin Hrustic
+    penalty_backup: Nestory Irankunda
+    free_kick: Nestory Irankunda
+    corner: Ajdin Hrustic
+  - team: Turkiye
+    penalty_primary: Hakan Calhanoglu
+    penalty_backup: Kerem Akturkoglu
+    free_kick: Hakan Calhanoglu
+    corner: Arda Guler
+  - team: Germany
+    penalty_primary: Kai Havertz
+    penalty_backup: Joshua Kimmich
+    free_kick: Joshua Kimmich
+    corner: Florian Wirtz
+  - team: Curacao
+    penalty_primary: Leandro Bacuna
+    penalty_backup: Juninho Bacuna
+    free_kick: Leandro Bacuna
+    corner: Jeremy Antonisse
+  - team: Ivory Coast
+    penalty_primary: Franck Kessie
+    penalty_backup: Ibrahim Sangare
+    free_kick: Amad Diallo
+    corner: Yan Diomande
+  - team: Ecuador
+    penalty_primary: Enner Valencia
+    penalty_backup: Jordy Caicedo
+    free_kick: Moises Caicedo
+    corner: Jordy Alcivar
+  - team: Netherlands
+    penalty_primary: Memphis Depay
+    penalty_backup: Cody Gakpo
+    free_kick: Memphis Depay
+    corner: Tijjani Reijnders
+  - team: Japan
+    penalty_primary: Ayase Ueda
+    penalty_backup: Ritsu Doan
+    free_kick: Takefusa Kubo
+    corner: Junya Ito
+  - team: Tunisia
+    penalty_primary: Ali Abdi
+    penalty_backup: Ismael Gharbi
+    free_kick: Hannibal Mejbri
+    corner: Ali Abdi
+  - team: Sweden
+    penalty_primary: Viktor Gyokeres
+    penalty_backup: Alexander Isak
+    free_kick: Benjamin Nygren
+    corner: Yasin Ayari
+  - team: Belgium
+    penalty_primary: Kevin De Bruyne
+    penalty_backup: Romelu Lukaku
+    free_kick: Kevin De Bruyne
+    corner: Youri Tielemans
+  - team: Egypt
+    penalty_primary: Mohamed Salah
+    penalty_backup: Omar Marmoush
+    free_kick: Mohamed Salah
+    corner: Omar Marmoush
+  - team: Iran
+    penalty_primary: Mehdi Taremi
+    penalty_backup: Amirhossein Hosseinzadeh
+    free_kick: Saman Ghoddos
+    corner: Amirhossein Hosseinzadeh
+  - team: New Zealand
+    penalty_primary: Chris Wood
+    penalty_backup: Ben Waine
+    free_kick: Tim Payne
+    corner: Francis de Vries
+  - team: Spain
+    penalty_primary: Mikel Oyarzabal
+    penalty_backup: Lamine Yamal
+    free_kick: Lamine Yamal
+    corner: Pedri
+  - team: Cape Verde
+    penalty_primary: Dailon Livramento
+    penalty_backup: Ryan Mendes
+    free_kick: Jamiro Monteiro
+    corner: Laros Duarte
+  - team: Saudi Arabia
+    penalty_primary: Salem Al-Dawsari
+    penalty_backup: Firas Al Buraikan
+    free_kick: Salem Al-Dawsari
+    corner: Musab Al-Juwayr
+  - team: Uruguay
+    penalty_primary: Federico Valverde
+    penalty_backup: Darwin Nunez
+    free_kick: Giorgian De Arrascaeta
+    corner: Federico Valverde
+  - team: France
+    penalty_primary: Kylian Mbappe
+    penalty_backup: Ousmane Dembele
+    free_kick: Michael Olise
+    corner: Rayan Cherki
+  - team: Senegal
+    penalty_primary: Sadio Mane
+    penalty_backup: Nicolas Jackson
+    free_kick: Lamine Camara
+    corner: Krepin Diatta
+  - team: Norway
+    penalty_primary: Erling Haaland
+    free_kick: Martin Odegaard
+    corner: Julian Ryerson
+  - team: Iraq
+    penalty_primary: Aymen Hussein
+    penalty_backup: Amir Al-Ammari
+    free_kick: Amir Al-Ammari
+    corner: Ali Jasim
+  - team: Argentina
+    penalty_primary: Lionel Messi
+    penalty_backup: Lautaro Martinez
+    free_kick: Lionel Messi
+    corner: Julian Alvarez
+  - team: Algeria
+    penalty_primary: Riyad Mahrez
+    penalty_backup: Mohamed Amoura
+    free_kick: Riyad Mahrez
+    corner: Houssem Aouar
+  - team: Austria
+    penalty_primary: Marko Arnautovic
+    penalty_backup: Marcel Sabitzer
+    free_kick: Marcel Sabitzer
+    corner: David Alaba
+  - team: Jordan
+    penalty_primary: Ali Olwan
+    penalty_backup: Mousa Tamari
+    free_kick: Mousa Tamari
+    corner: Mahmoud Al Mardi
+  - team: Portugal
+    penalty_primary: Bruno Fernandes
+    penalty_backup: Cristiano Ronaldo
+    free_kick: Bruno Fernandes
+    corner: Bernardo Silva
+  - team: Uzbekistan
+    penalty_primary: Otabek Shukurov
+    penalty_backup: Eldor Shomurodov
+    free_kick: Abbosbek Fayzullaev
+    corner: Otabek Shukurov
+  - team: Colombia
+    penalty_primary: James Rodriguez
+    penalty_backup: Luis Diaz
+    free_kick: James Rodriguez
+    corner: Jhon Arias
+  - team: DR Congo
+    penalty_primary: Yoane Wissa
+    penalty_backup: Cedric Bakambu
+    free_kick: Arthur Masuaku
+    corner: Theo Bongonda
+  - team: England
+    penalty_primary: Harry Kane
+    penalty_backup: Marcus Rashford
+    free_kick: Declan Rice
+    corner: Bukayo Saka
+  - team: Croatia
+    penalty_primary: Luka Modric
+    penalty_backup: Ante Budimir
+    free_kick: Luka Modric
+    corner: Ivan Perisic
+  - team: Ghana
+    penalty_primary: Jordan Ayew
+    free_kick: Jordan Ayew
+    corner: Kamaldeen Sulemana
+  - team: Panama
+    penalty_primary: Eric Davis
+    penalty_backup: Adalberto Carrasquilla
+    free_kick: Eric Davis
+    corner: Adalberto Carrasquilla

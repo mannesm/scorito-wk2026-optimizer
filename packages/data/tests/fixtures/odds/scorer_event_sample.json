@@ -1,0 +1,94 @@
+{
+ "id": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+ "sport_key": "soccer_fifa_world_cup",
+ "sport_title": "FIFA World Cup",
+ "commence_time": "2026-06-11T19:00:00Z",
+ "home_team": "Mexico",
+ "away_team": "South Africa",
+ "bookmakers": [
+  {
+   "key": "northbet",
+   "title": "NorthBet",
+   "markets": [
+    {
+     "key": "player_goal_scorer_anytime",
+     "last_update": "2026-06-09T02:42:49Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "description": "Mateo Ruvalcaba",
+       "price": 2.1
+      },
+      {
+       "name": "Yes",
+       "description": "Adrian Quintela Soto",
+       "price": 2.4
+      },
+      {
+       "name": "Yes",
+       "description": "Emilio Barragan",
+       "price": 2.5
+      },
+      {
+       "name": "Yes",
+       "description": "Gael Montoya",
+       "price": 2.5
+      },
+      {
+       "name": "Yes",
+       "description": "Joaquin Estrada",
+       "price": 2.9
+      },
+      {
+       "name": "Yes",
+       "description": "Lucio Armenta Vidal",
+       "price": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "harborwager",
+   "title": "Harbor Wager",
+   "markets": [
+    {
+     "key": "player_goal_scorer_anytime",
+     "last_update": "2026-06-09T02:42:49Z",
+     "outcomes": [
+      {
+       "name": "Yes",
+       "description": "Mateo Ruvalcaba",
+       "price": 2.15
+      },
+      {
+       "name": "Yes",
+       "description": "Adrian Quintela Soto",
+       "price": 2.4
+      },
+      {
+       "name": "Yes",
+       "description": "Emilio Barragan",
+       "price": 2.45
+      },
+      {
+       "name": "Yes",
+       "description": "Gael Montoya",
+       "price": 2.55
+      },
+      {
+       "name": "Yes",
+       "description": "Joaquin Estrada",
+       "price": 2.8
+      },
+      {
+       "name": "Yes",
+       "description": "Lucio Armenta Vidal",
+       "price": 3.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

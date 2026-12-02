@@ -1,0 +1,59 @@
+[project]
+name = "wc-scorito-ai"
+version = "0.1.0"
+description = "Market-anchored expected-points optimizer for the Scorito WK 2026 pool"
+requires-python = ">=3.13"
+dependencies = [
+    "scorito-contracts",
+    "scorito-data",
+    "scorito-match-model",
+    "scorito-scorelines",
+    "scorito-topscorers",
+    "scorito-tournament",
+    "scorito-strategy",
+    "scorito-backtest",
+    "scorito-orchestration",
+    "scorito-jointopt",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+scorito-contracts = { workspace = true }
+scorito-data = { workspace = true }
+scorito-match-model = { workspace = true }
+scorito-scorelines = { workspace = true }
+scorito-topscorers = { workspace = true }
+scorito-tournament = { workspace = true }
+scorito-strategy = { workspace = true }
+scorito-backtest = { workspace = true }
+scorito-orchestration = { workspace = true }
+scorito-jointopt = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["packages"]
+# importlib mode lets every package keep its own tests/conftest.py without module-name collisions.
+addopts = "--import-mode=importlib"
+filterwarnings = ["ignore::DeprecationWarning"]
+markers = [
+    "slow: slow tests (e.g. penaltyblog model fits); deselect with -m 'not slow'",
+]

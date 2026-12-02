@@ -1,0 +1,22 @@
+SCORITO WK 2026 — FILL SHEET (manual entry)
+===========================================
+
+QF SCORELINES (4)
+-----------------
+                  France (FRA)  1 - 0  Morocco (MAR)                 [#b6e926d7f026782b9cab2fa02b823d92]
+                   Spain (ESP)  2 - 1  Belgium (BEL)                 [#fca257de4583bd4bc592e8b2a8f24ad7]
+                  Norway (NOR)  1 - 2  England (ENG)                 [#e66e4478b739fa0657a7a11235e1fcee]
+               Argentina (ARG)  1 - 0  Switzerland (CHE)             [#200d9cd5eda092c7eb778cc104cd2fd2]
+
+TOPSCORERS (4)
+--------------
+   1. Kylian Mbappé (FRA, ATT)  [#FRA_kylian_mbappe]
+   2. Harry Kane (ENG, ATT)  [#ENG_harry_kane]
+   3. Lionel Messi (ARG, ATT)  [#ARG_lionel_messi]
+   4. Jude Bellingham (ENG, MID)  [#ENG_jude_bellingham]
+
+CHAMPION (locked at the group deadline)
+---------------------------------------
+  (no champion)
+
+READBACK CHECKSUM: 4 scorelines, 8 total goals

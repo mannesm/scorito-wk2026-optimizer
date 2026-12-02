@@ -1,0 +1,17 @@
+{
+  "entry_hash": "sha256:7121f640e084027e5d4e32e4da33dabbd2cc125ede74d96e196f8237a343c474",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "objective": "ev_points",
+  "expected_total_points": 2393.6110845474777,
+  "p_win_estimate": null,
+  "odds_coverage_market_grids": 72,
+  "champion": "ESP",
+  "notes": [
+    "topscorers: scorer odds for 48 teams from 72 events (48 books)",
+    "topscorers: curated penalty fold-in ON (153 curated takers; per-team pen-rate scaled by attacking dominance over 48 teams, base=0.25)",
+    "topscorers: 0/6 selected picks are fold-in-driven",
+    "champion: market-anchored to de-vigged outright futures (48 teams)",
+    "champion: sim(rating_scale=0.5)-vs-market champion KL=0.1491 (pass calibrate_champion_scale=True to minimize)"
+  ],
+  "created_utc": "2026-06-09T15:50:29.016165+00:00"
+}

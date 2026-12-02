@@ -1,0 +1,20 @@
+SCORITO WK 2026 — FILL SHEET (manual entry)
+===========================================
+
+SF SCORELINES (2)
+-----------------
+                  France (FRA)  2 - 1  Spain (ESP)                   [#f9aa13a662d1658e5a02cfc06d6a2d73]
+                 England (ENG)  1 - 0  Argentina (ARG)               [#ced22494ae0bbb8cc4f7108bf6f493df]
+
+TOPSCORERS (4)
+--------------
+   1. Kylian Mbappé (FRA, ATT)  [#FRA_kylian_mbappe]
+   2. Jude Bellingham (ENG, MID)  [#ENG_jude_bellingham]
+   3. Lionel Messi (ARG, ATT)  [#ARG_lionel_messi]
+   4. Harry Kane (ENG, ATT)  [#ENG_harry_kane]
+
+CHAMPION (locked at the group deadline)
+---------------------------------------
+  (no champion)
+
+READBACK CHECKSUM: 2 scorelines, 4 total goals

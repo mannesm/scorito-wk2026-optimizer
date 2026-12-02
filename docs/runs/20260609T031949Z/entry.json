@@ -1,0 +1,1867 @@
+{
+  "created_utc": "2026-06-09T03:19:49.585207Z",
+  "phase": "GROUP",
+  "scorelines": [
+    {
+      "match_id": "G_A_01",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 22.691310553434786,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          22.634525762095482
+        ],
+        [
+          3,
+          0,
+          21.852173578748552
+        ],
+        [
+          2,
+          1,
+          21.713248606894226
+        ]
+      ]
+    },
+    {
+      "match_id": "G_A_02",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 12.308865010474227,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          12.053434542203615
+        ],
+        [
+          2,
+          0,
+          11.898236986533934
+        ],
+        [
+          1,
+          1,
+          11.598426176799588
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 17.520783903826977,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          17.316721315776224
+        ],
+        [
+          2,
+          1,
+          17.10899108192049
+        ],
+        [
+          3,
+          0,
+          16.5508604910978
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 16.11174884796262,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          15.776993314940373
+        ],
+        [
+          2,
+          1,
+          15.647448929313036
+        ],
+        [
+          3,
+          0,
+          15.007031762607546
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_02",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 25.571360546784174,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          3,
+          25.1763235809773
+        ],
+        [
+          0,
+          1,
+          25.031666475056475
+        ],
+        [
+          1,
+          2,
+          24.640115178192413
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 18.943547187262965,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          18.864333353912496
+        ],
+        [
+          2,
+          1,
+          18.550239457595133
+        ],
+        [
+          3,
+          0,
+          18.11289943946568
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_02",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 20.47144443735785,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          20.35103632874447
+        ],
+        [
+          1,
+          2,
+          20.123707470138495
+        ],
+        [
+          0,
+          3,
+          19.81946361712602
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_02",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 18.3707570339448,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          18.315610383085247
+        ],
+        [
+          1,
+          2,
+          18.121277641379866
+        ],
+        [
+          0,
+          3,
+          17.61077877250429
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_01",
+      "home_goals": 3,
+      "away_goals": 0,
+      "expected_points": 29.674605709611882,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          4,
+          0,
+          29.556218027135788
+        ],
+        [
+          2,
+          0,
+          29.28316245408948
+        ],
+        [
+          5,
+          0,
+          29.102159635100453
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_02",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 13.795042492301588,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          13.158535527909878
+        ],
+        [
+          1,
+          2,
+          13.065099512677083
+        ],
+        [
+          0,
+          3,
+          12.388592241561373
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 15.347490808672742,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          15.319449777578118
+        ],
+        [
+          2,
+          0,
+          15.206997024540101
+        ],
+        [
+          3,
+          1,
+          14.641472085704834
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_02",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 16.67257861797077,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          16.409860249116406
+        ],
+        [
+          2,
+          1,
+          16.267735148950305
+        ],
+        [
+          3,
+          0,
+          15.650728859207062
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 18.91981597891491,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          18.892316233843847
+        ],
+        [
+          2,
+          1,
+          18.636618832088306
+        ],
+        [
+          3,
+          0,
+          18.181924798885532
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_02",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 16.827363122427737,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          16.59645637645739
+        ],
+        [
+          2,
+          1,
+          16.460727421892354
+        ],
+        [
+          3,
+          0,
+          15.84805716640965
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_01",
+      "home_goals": 3,
+      "away_goals": 0,
+      "expected_points": 28.769659071113743,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          28.650022610048055
+        ],
+        [
+          4,
+          0,
+          28.328940828639816
+        ],
+        [
+          1,
+          0,
+          27.826526983271833
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_02",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 22.106183092936845,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          21.971120521875857
+        ],
+        [
+          1,
+          2,
+          21.402998315614845
+        ],
+        [
+          0,
+          3,
+          21.37731862459028
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_01",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 21.467153459072076,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          21.356323447750697
+        ],
+        [
+          2,
+          1,
+          20.883427490835626
+        ],
+        [
+          3,
+          0,
+          20.749822514835003
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_02",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 26.19834043875929,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          3,
+          25.870050982107145
+        ],
+        [
+          0,
+          1,
+          25.597818974572963
+        ],
+        [
+          1,
+          2,
+          25.195895073064204
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_01",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 22.586305703836647,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          22.39825278495511
+        ],
+        [
+          3,
+          0,
+          21.886255727096685
+        ],
+        [
+          2,
+          1,
+          21.84403822612445
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_02",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 23.56676783065905,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          23.20014767451825
+        ],
+        [
+          2,
+          1,
+          23.143506768720968
+        ],
+        [
+          1,
+          0,
+          23.114377529462534
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_01",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 24.381131771367073,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          23.958993511892523
+        ],
+        [
+          1,
+          0,
+          23.91457207448463
+        ],
+        [
+          2,
+          1,
+          23.70258404224555
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_02",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 22.31770182273114,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          22.167706548234044
+        ],
+        [
+          0,
+          3,
+          21.592188905571092
+        ],
+        [
+          1,
+          2,
+          21.583662056874577
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_01",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 18.224145356830796,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          18.125224887789233
+        ],
+        [
+          2,
+          1,
+          17.909751832366563
+        ],
+        [
+          3,
+          0,
+          17.39504493327141
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_02",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 15.256195834912871,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          15.010461032569282
+        ],
+        [
+          2,
+          0,
+          14.991074169347065
+        ],
+        [
+          3,
+          1,
+          14.307417491491393
+        ]
+      ]
+    },
+    {
+      "match_id": "G_A_03",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 16.202151341056467,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          15.894021928579862
+        ],
+        [
+          2,
+          1,
+          15.774168334123585
+        ],
+        [
+          3,
+          0,
+          15.133215413311552
+        ]
+      ]
+    },
+    {
+      "match_id": "G_A_04",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 17.45448889462864,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          17.241164331866067
+        ],
+        [
+          2,
+          1,
+          17.03482995401341
+        ],
+        [
+          3,
+          0,
+          16.472871515099467
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_03",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 18.919690954103864,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          18.909340178700056
+        ],
+        [
+          2,
+          1,
+          18.672403213076073
+        ],
+        [
+          3,
+          0,
+          18.212887945560958
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_04",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 23.89283204302191,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          23.633416057315262
+        ],
+        [
+          3,
+          0,
+          23.193094438104506
+        ],
+        [
+          2,
+          1,
+          22.891947140689627
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_03",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 16.11924832958525,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          15.785382323560365
+        ],
+        [
+          1,
+          2,
+          15.655619767055319
+        ],
+        [
+          0,
+          3,
+          15.015498841502245
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_04",
+      "home_goals": 3,
+      "away_goals": 0,
+      "expected_points": 29.08860832373545,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          28.856083888478143
+        ],
+        [
+          4,
+          0,
+          28.76743791185596
+        ],
+        [
+          5,
+          0,
+          28.20048973321506
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_03",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 17.692613545637155,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          17.62000038430985
+        ],
+        [
+          2,
+          1,
+          17.510668961205432
+        ],
+        [
+          3,
+          0,
+          16.93491549288016
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_04",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 14.321394406988883,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          13.97906837204026
+        ],
+        [
+          2,
+          0,
+          13.949050540727189
+        ],
+        [
+          3,
+          1,
+          13.261458168006861
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 19.733570409965015,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          19.619107664986092
+        ],
+        [
+          2,
+          1,
+          19.522369675651905
+        ],
+        [
+          3,
+          0,
+          19.115294951035324
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_04",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 25.902541094795698,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          25.49816752951919
+        ],
+        [
+          1,
+          0,
+          25.34928142736335
+        ],
+        [
+          2,
+          1,
+          24.863496292299438
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 18.82100158290384,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          18.799840518917232
+        ],
+        [
+          2,
+          1,
+          18.639815587018767
+        ],
+        [
+          3,
+          0,
+          18.15724154763847
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_04",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 17.901879505095447,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          17.67996460167981
+        ],
+        [
+          1,
+          2,
+          17.400207662684416
+        ],
+        [
+          0,
+          3,
+          16.884497500630676
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 22.243375844445747,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          22.01783619061638
+        ],
+        [
+          2,
+          1,
+          21.65935477215045
+        ],
+        [
+          3,
+          0,
+          21.608178720662597
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_04",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 17.588439068372427,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          17.400447536862803
+        ],
+        [
+          1,
+          2,
+          17.197188372316937
+        ],
+        [
+          0,
+          3,
+          16.64130014476197
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 28.33041478425373,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          28.233715953810343
+        ],
+        [
+          4,
+          0,
+          27.606583131093583
+        ],
+        [
+          1,
+          0,
+          27.536205567935422
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_04",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 22.036187850656493,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          21.84887445672199
+        ],
+        [
+          2,
+          1,
+          21.437609291743957
+        ],
+        [
+          3,
+          0,
+          21.368425947261994
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 27.493594715501644,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          27.280081787187655
+        ],
+        [
+          1,
+          0,
+          26.78056954686982
+        ],
+        [
+          4,
+          0,
+          26.611772778180402
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_04",
+      "home_goals": 2,
+      "away_goals": 1,
+      "expected_points": 14.465578666670783,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          14.43807185628777
+        ],
+        [
+          2,
+          0,
+          14.281969799029827
+        ],
+        [
+          3,
+          1,
+          13.780995557228676
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 18.974546716894096,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          18.971101250100038
+        ],
+        [
+          2,
+          1,
+          18.744160583619394
+        ],
+        [
+          3,
+          0,
+          18.286997998882665
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_04",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 20.292727721995366,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          20.19689401050691
+        ],
+        [
+          1,
+          2,
+          19.944291531346952
+        ],
+        [
+          0,
+          3,
+          19.624854799764588
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 24.9852894497905,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          3,
+          0,
+          24.66510183478607
+        ],
+        [
+          1,
+          0,
+          24.446588681623613
+        ],
+        [
+          2,
+          1,
+          24.324824521372545
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_04",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 21.525908944956782,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          21.50085845265918
+        ],
+        [
+          2,
+          1,
+          20.802167569754488
+        ],
+        [
+          3,
+          0,
+          20.723322695751065
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_03",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 23.60361785655394,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          23.217239943719164
+        ],
+        [
+          3,
+          0,
+          23.102359306660272
+        ],
+        [
+          2,
+          1,
+          22.969868920040696
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_04",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 20.65961044033353,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          20.614835925039074
+        ],
+        [
+          1,
+          2,
+          20.160373662332088
+        ],
+        [
+          0,
+          3,
+          19.92216532521998
+        ]
+      ]
+    },
+    {
+      "match_id": "G_A_05",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 17.59116390185321,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          17.425241233260927
+        ],
+        [
+          2,
+          1,
+          17.241494023235724
+        ],
+        [
+          3,
+          0,
+          16.680078130370713
+        ]
+      ]
+    },
+    {
+      "match_id": "G_A_06",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 16.235513130288023,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          16.0153825642573
+        ],
+        [
+          1,
+          2,
+          15.962606072728272
+        ],
+        [
+          0,
+          3,
+          15.301544958330112
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_05",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 14.66609353552994,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          2,
+          14.51529541892097
+        ],
+        [
+          0,
+          2,
+          14.422027940742018
+        ],
+        [
+          1,
+          3,
+          13.812514485627977
+        ]
+      ]
+    },
+    {
+      "match_id": "G_B_06",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 19.92848208161142,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          19.922437538570463
+        ],
+        [
+          2,
+          1,
+          19.526077042203198
+        ],
+        [
+          3,
+          0,
+          19.194366540817782
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_05",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 20.52130911644074,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          20.35751137350217
+        ],
+        [
+          1,
+          2,
+          20.232754083293027
+        ],
+        [
+          0,
+          3,
+          19.91472990804542
+        ]
+      ]
+    },
+    {
+      "match_id": "G_C_06",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 23.117368465510538,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          22.767529244604212
+        ],
+        [
+          3,
+          0,
+          22.594688516479387
+        ],
+        [
+          2,
+          1,
+          22.546283444557787
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_05",
+      "home_goals": 2,
+      "away_goals": 1,
+      "expected_points": 12.067098832465213,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          11.918732133881207
+        ],
+        [
+          1,
+          2,
+          11.78556993734935
+        ],
+        [
+          2,
+          0,
+          11.737214250675049
+        ]
+      ]
+    },
+    {
+      "match_id": "G_D_06",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 14.81306474515017,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          14.470642104222396
+        ],
+        [
+          2,
+          0,
+          14.467522390473471
+        ],
+        [
+          3,
+          1,
+          13.756579954914727
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_05",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 25.122543303722995,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          3,
+          24.67232372431093
+        ],
+        [
+          0,
+          1,
+          24.632436578341323
+        ],
+        [
+          1,
+          2,
+          24.22186580482279
+        ]
+      ]
+    },
+    {
+      "match_id": "G_E_06",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 17.601938148753938,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          17.575466606109988
+        ],
+        [
+          1,
+          2,
+          17.5264344231224
+        ],
+        [
+          0,
+          3,
+          16.930575151339085
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_05",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 15.028284853319724,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          14.907835218761507
+        ],
+        [
+          2,
+          0,
+          14.82027790328714
+        ],
+        [
+          3,
+          1,
+          14.212890432846223
+        ]
+      ]
+    },
+    {
+      "match_id": "G_F_06",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 20.678168984045335,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          20.528440380281864
+        ],
+        [
+          1,
+          2,
+          20.333475340521986
+        ],
+        [
+          0,
+          3,
+          20.046691154616056
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_05",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 14.423373159886086,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          13.907068182332427
+        ],
+        [
+          2,
+          1,
+          13.830722902446627
+        ],
+        [
+          3,
+          0,
+          13.143410102139537
+        ]
+      ]
+    },
+    {
+      "match_id": "G_G_06",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 24.2258075581433,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          23.789755898434432
+        ],
+        [
+          0,
+          3,
+          23.758710191231387
+        ],
+        [
+          1,
+          2,
+          23.5124377805529
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_05",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 12.255518398328514,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          12.117772082965255
+        ],
+        [
+          2,
+          0,
+          11.914381320113154
+        ],
+        [
+          3,
+          1,
+          11.409612060266456
+        ]
+      ]
+    },
+    {
+      "match_id": "G_H_06",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 18.99933205803807,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          18.946893797507315
+        ],
+        [
+          1,
+          2,
+          18.829978025952574
+        ],
+        [
+          0,
+          3,
+          18.35608444849061
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_05",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 16.847730562127026,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          2,
+          16.740209540518972
+        ],
+        [
+          1,
+          2,
+          16.711790395443064
+        ],
+        [
+          0,
+          3,
+          16.06995743060216
+        ]
+      ]
+    },
+    {
+      "match_id": "G_I_06",
+      "home_goals": 2,
+      "away_goals": 0,
+      "expected_points": 22.004495713299928,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          0,
+          21.8160966501165
+        ],
+        [
+          2,
+          1,
+          21.415844702082367
+        ],
+        [
+          3,
+          0,
+          21.339873916367285
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_05",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 14.921835306386201,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          2,
+          14.604987798949315
+        ],
+        [
+          0,
+          2,
+          14.597192599348569
+        ],
+        [
+          1,
+          3,
+          13.89322348903825
+        ]
+      ]
+    },
+    {
+      "match_id": "G_J_06",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 26.062958958339223,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          3,
+          25.733663495230715
+        ],
+        [
+          0,
+          1,
+          25.470306155998475
+        ],
+        [
+          1,
+          2,
+          25.09904033296492
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_05",
+      "home_goals": 0,
+      "away_goals": 1,
+      "expected_points": 14.404876622311503,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          1,
+          2,
+          14.302327481662905
+        ],
+        [
+          0,
+          2,
+          14.1747891677474
+        ],
+        [
+          1,
+          3,
+          13.601289526472089
+        ]
+      ]
+    },
+    {
+      "match_id": "G_K_06",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 13.517082524724493,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          1,
+          13.291962446428673
+        ],
+        [
+          2,
+          0,
+          13.1743080207331
+        ],
+        [
+          3,
+          1,
+          12.576439371590832
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_05",
+      "home_goals": 0,
+      "away_goals": 2,
+      "expected_points": 23.8078055191893,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          0,
+          1,
+          23.387400019836786
+        ],
+        [
+          0,
+          3,
+          23.349512381362977
+        ],
+        [
+          1,
+          2,
+          23.19763553789931
+        ]
+      ]
+    },
+    {
+      "match_id": "G_L_06",
+      "home_goals": 1,
+      "away_goals": 0,
+      "expected_points": 19.21608655709843,
+      "grid_source": "market",
+      "top_alternatives": [
+        [
+          2,
+          0,
+          19.138710609845212
+        ],
+        [
+          2,
+          1,
+          18.778547865407788
+        ],
+        [
+          3,
+          0,
+          18.37492539429275
+        ]
+      ]
+    }
+  ],
+  "topscorers": [
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "GER_florian_wirtz",
+        "display": "Florian Wirtz",
+        "team": {
+          "iso3": "GER",
+          "display": "Germany",
+          "martj42_name": "Germany",
+          "elo_name": "Germany"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 2.5441814745041476,
+      "expected_points": 40.70690359206636
+    },
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "PRT_samu_costa",
+        "display": "Samú Costa",
+        "team": {
+          "iso3": "PRT",
+          "display": "Portugal",
+          "martj42_name": "Portugal",
+          "elo_name": "Portugal"
+        },
+        "position": "DEF",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 1.1805016059272058,
+      "expected_points": 37.776051389670585
+    },
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "GER_jamal_musiala",
+        "display": "Jamal Musiala",
+        "team": {
+          "iso3": "GER",
+          "display": "Germany",
+          "martj42_name": "Germany",
+          "elo_name": "Germany"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 2.323615518314326,
+      "expected_points": 37.177848293029214
+    },
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "GER_leroy_sane",
+        "display": "Leroy Sané",
+        "team": {
+          "iso3": "GER",
+          "display": "Germany",
+          "martj42_name": "Germany",
+          "elo_name": "Germany"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 2.1740192018721802,
+      "expected_points": 34.784307229954884
+    },
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "NOR_erling_haaland",
+        "display": "Erling Haaland",
+        "team": {
+          "iso3": "NOR",
+          "display": "Norway",
+          "martj42_name": "Norway",
+          "elo_name": "Norway"
+        },
+        "position": "ATT",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 3.706601680604927,
+      "expected_points": 29.652813444839417
+    },
+    {
+      "phase": "GROUP",
+      "player": {
+        "player_id": "AUT_marcel_sabitzer",
+        "display": "Marcel Sabitzer",
+        "team": {
+          "iso3": "AUT",
+          "display": "Austria",
+          "martj42_name": "Austria",
+          "elo_name": "Austria"
+        },
+        "position": "MID",
+        "position_source": "provisional",
+        "is_penalty_taker": false,
+        "is_set_piece_taker": false
+      },
+      "expected_goals": 1.7329746830005248,
+      "expected_points": 27.727594928008397
+    }
+  ],
+  "champion": {
+    "team": {
+      "iso3": "BRA",
+      "display": "Brazil",
+      "martj42_name": "Brazil",
+      "elo_name": "Brazil"
+    },
+    "p_champion": 0.12,
+    "expected_points": 30.0,
+    "ownership_estimate": null
+  },
+  "objective": "expected_rank",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "expected_total_points": 1662.2330620392424,
+  "p_win_estimate": null,
+  "entry_hash": "sha256:11d1c432ae6fe8543ade836489ada69a512f69b9ac5464e96afa599c7819a0fa",
+  "model_snapshot_ref": ""
+}

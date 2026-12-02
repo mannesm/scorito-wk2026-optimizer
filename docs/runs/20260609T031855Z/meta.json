@@ -1,0 +1,13 @@
+{
+  "entry_hash": "sha256:e77783e6b9e38a02688af023ee8949c33927f839f9af8f01409da366a79d9f30",
+  "scoring_rules_digest": "sha256:f9815a990688ed3f5207d843ce21c2a339d6dcfe1082649e7a19755f6de528d2",
+  "objective": "expected_rank",
+  "expected_total_points": 1665.0663953725757,
+  "p_win_estimate": null,
+  "odds_coverage_market_grids": 72,
+  "champion": "ESP",
+  "notes": [
+    "topscorers: scorer odds for 48 teams from 72 events (48 books)"
+  ],
+  "created_utc": "2026-06-09T03:18:55.564164+00:00"
+}

@@ -1,0 +1,81 @@
+# Scorito WK 2026 — VERIFIED scoring rules (the optimizer's objective function).
+# Source: in-app Scorito "Punten" / "Spelregels" screens, captured by the user 2026-06-09.
+# Every value below is source=verified. This file is the single source of truth for the objective.
+# Schema → packages/contracts/src/scorito_contracts/scoring.py (ScoringRules / RuleValue).
+#
+# STRUCTURE NOTE (exploit this): all per-round values are LINEAR in the round index r
+#   (GROUP r=1, R32 r=2, R16 r=3, QF r=4, SF r=5, FINAL r=6):
+#     match.exact = 45*r   match.toto = 30*r   topscorer base*r  (DEF/GK 32, MID 16, ATT 8)
+#   exact:toto = 1.5:1 in every round; topscorer DEF:MID:ATT = 4:2:1 in every round.
+
+meta:
+  source: verified
+  captured: "2026-06-09"
+  source_detail: "Scorito app Punten + Spelregels screens (WK-spel)"
+  edition: "WK 2026"
+
+# --- exact vs toto do NOT stack: score = max(exact if exact, toto if result correct, 0).
+# Confirmed by the in-app example: predicting 2-1 and it ends 4-2 earns only the 30 toto.
+stacking:
+  exact_and_toto_stack: { value: 0.0, source: verified, note: "non-stacking; take the higher" }
+closeness_tier: null            # verified: no 'close score' partial-credit tier exists
+goal_difference_bonus: null     # verified: none
+progression_bonus: null         # verified: none (the only bonus is champion 250)
+
+# --- match prediction points per phase ---
+match:
+  GROUP:  { exact: {value: 45,  source: verified}, toto: {value: 30,  source: verified} }
+  R32:    { exact: {value: 90,  source: verified}, toto: {value: 60,  source: verified} }   # zestiende finale
+  R16:    { exact: {value: 135, source: verified}, toto: {value: 90,  source: verified} }   # achtste finale
+  QF:     { exact: {value: 180, source: verified}, toto: {value: 120, source: verified} }   # kwartfinale
+  SF:     { exact: {value: 225, source: verified}, toto: {value: 150, source: verified} }   # halve finale
+  FINAL:  { exact: {value: 270, source: verified}, toto: {value: 180, source: verified} }
+
+# --- group standings (group phase only; derived automatically from match predictions) ---
+standings:
+  per_position: { value: 25, source: verified, note: "max 100 per group (4 positions)" }
+  max_per_group: 100
+  # tiebreaker order for the PREDICTED final table when teams are level on predicted points:
+  tiebreakers:                  # verified, in this exact order
+    - h2h_points                # 1. points in matches between the tied teams
+    - h2h_goal_difference       # 2. GD in matches between tied teams
+    - h2h_goals_scored          # 3. goals in matches between tied teams
+    - reapply_h2h_among_still_tied  # 4. re-apply 1-3 among teams still level; else go to 5
+    - overall_goal_difference   # 5. GD in all group matches
+    - overall_goals_scored      # 6. goals in all group matches
+    - fifa_ranking              # 7. higher FIFA ranking
+
+# --- topscorers: per-goal value by position and phase ---
+# counts: 6 in the group phase, 4 in each knockout round (new picks per round).
+topscorers:
+  counts:
+    GROUP: { value: 6, source: verified, note: "score across that team's 3 group matches" }
+    R32:   { value: 4, source: verified }
+    R16:   { value: 4, source: verified }
+    QF:    { value: 4, source: verified }
+    SF:    { value: 4, source: verified }
+    FINAL: { value: 4, source: verified }
+  per_goal:                     # points per goal; own goals & shootout goals = 0; penalty in (extra)time counts
+    GROUP:  { GK: 32,  DEF: 32,  MID: 16, ATT: 8  }
+    R32:    { GK: 64,  DEF: 64,  MID: 32, ATT: 16 }
+    R16:    { GK: 96,  DEF: 96,  MID: 48, ATT: 24 }
+    QF:     { GK: 128, DEF: 128, MID: 64, ATT: 32 }
+    SF:     { GK: 160, DEF: 160, MID: 80, ATT: 40 }
+    FINAL:  { GK: 192, DEF: 192, MID: 96, ATT: 48 }
+  scoring_goals_only: { value: 1.0, source: verified, note: "assists & cards NOT scored; own goals = 0" }
+
+# --- champion bonus (the 'bonusvraag': Welk land wordt kampioen?) ---
+champion_bonus: { value: 250, source: verified, note: "locked at the group deadline; cannot be changed" }
+
+# --- deadlines (CEST) ---
+deadlines:
+  GROUP: "2026-06-11T21:00:00+02:00"   # verified: 11 juni 21:00 CEST
+  # knockout rounds: deadline = kickoff of that round's first match (per-round, set later)
+
+# --- operational rules that affect strategy (verified) ---
+operational:
+  ko_score_basis: "after_extra_time"   # 120 min + extra time; penalty shootout excluded
+  penalty_in_play_counts: true         # a penalty goal in regular/extra time counts
+  removed_player_no_replacement: true  # if a picked topscorer's team/player exits, NO replacement that phase
+  pool_tiebreaker: "earliest_registration"  # ranking ties → earliest signup ranks higher → REGISTER EARLY
+  goal_attribution_source: "FIFA via Gracenote; FIFA reassignments adopted until next phase starts (final: +24h)"

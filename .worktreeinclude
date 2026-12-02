@@ -1,0 +1,4 @@
+# Files copied into each agent worktree (gitignore syntax; only gitignored files that match are copied).
+# Lets parallel agents reuse the .env and the odds cache instead of re-pulling (and re-burning credits).
+.env
+data/cache/
